@@ -1,0 +1,5 @@
+{
+  "version": 2,
+  "builds": [{"src": "api/slide.js", "use": "@vercel/node"}],
+  "routes": [{"src": "/slide", "dest": "/api/slide.js"}]
+}
